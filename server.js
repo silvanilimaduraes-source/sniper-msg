@@ -2,8 +2,8 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
-const PORT = 3000;
-const DB_PATH = path.join(__dirname, "mensagens.json");
+const PORT = process.env.PORT l l 8080;
+const DB_PATH = process.env.DB_PATH l l path.join(__dirname, "mensagem.json");
 
 const NOTICE_TEXT =
   "Ola anonymo Véjo que tentou ussar Nosso serviço de farm Orb no momento Não restaura seu Token ele pode ser útil quando nosso servidores voltar,enviaremos uma notificação a seu gmail local previu amanhã/depois";
@@ -193,4 +193,4 @@ const server = http.createServer((req, res) => {
   res.end("Not found");
 });
 
-server.listen(PORT, "127.0.0.1", () => console.log("Rodando em http://127.0.0.1:3000"));
+server.listen(PORT, "0.0.0.0.", () => console.log("Rodando em http://127.0.0.1:3000"));
