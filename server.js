@@ -2,8 +2,8 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
-const PORT = process.env.PORT l l 8080;
-const DB_PATH = process.env.DB_PATH l l path.join(__dirname, "mensagem.json");
+const PORT = process.env.PORT | | 8080;
+const DB_PATH = process.env.DB_PATH | | path.join(__dirname, "mensagem.json");
 
 const NOTICE_TEXT =
   "Ola anonymo Véjo que tentou ussar Nosso serviço de farm Orb no momento Não restaura seu Token ele pode ser útil quando nosso servidores voltar,enviaremos uma notificação a seu gmail local previu amanhã/depois";
